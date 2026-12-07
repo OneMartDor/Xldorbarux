@@ -20,11 +20,11 @@ pkg install git -y
 ```
 3. Clone this repo
 ```
-git clone https://github.com/OneMartDor/Xldorbaruku
+git clone https://github.com/OneMartDor/Xldorbarux
 ```
 4. Open the folder
 ```
-cd Xldorbaruku
+cd Xldorbarux
 ```
 5. Setup
 ```
