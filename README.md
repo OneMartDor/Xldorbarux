@@ -20,11 +20,11 @@ pkg install git -y
 ```
 3. Clone this repo
 ```
-git clone https://github.com/AbahJoyChisom/Xldorbaruya
+git clone https://github.com/OneMartDor/Xldorbaruku
 ```
 4. Open the folder
 ```
-cd Xldorbaruya
+cd Xldorbaruku
 ```
 5. Setup
 ```
