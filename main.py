@@ -25,6 +25,18 @@ from app.service.auth import AuthInstance
 from app.service.sentry import enter_sentry_mode
 from app.service.profile import get_profile_data, invalidate_profile_cache
 
+# ========== Utility Pesan ==========
+def pesan_error(msg):
+    console.print(f"[{_c('text_err')}]{msg}[/{_c('text_err')}]")
+
+def pesan_sukses(msg):
+    console.print(f"[{_c('text_ok')}]{msg}[/{_c('text_ok')}]")
+
+def pesan_info(msg):
+    console.print(f"[{_c('text_warn')}]{msg}[/{_c('text_warn')}]")
+
+# ========== Panel & Banner ==========
+
 WIDTH = 55
 
 def show_main_menu(profile, is_cached):
