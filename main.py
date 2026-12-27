@@ -82,7 +82,7 @@ def show_main_menu(profile, is_cached):
     print(" R. Registrasi Kartu")
     print(" P. Validasi PUK")
     print(" V. Validate msisdn")
-    print(" M. 🎨 Ganti Gaya")
+    menu.add_row("[bold]69[/]", f"[{_c('text_sub')}]🎨 Ganti Gaya[/]")
     print(" N. Notifikasi")
     print(" F. Refresh Data (Pulsa & Kuota)")
  #   print(" S. Sentry Mode")
