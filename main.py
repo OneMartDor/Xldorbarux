@@ -60,6 +60,7 @@ def show_main_menu(profile, is_cached):
     print(" R. Registrasi Kartu")
     print(" P. Validasi PUK")
     print(" V. Validate msisdn")
+    print(" M. 🎨 Ganti Gaya")
     print(" N. Notifikasi")
     print(" F. Refresh Data (Pulsa & Kuota)")
  #   print(" S. Sentry Mode")
