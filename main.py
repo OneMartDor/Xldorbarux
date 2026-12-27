@@ -7,12 +7,12 @@ import sys, json
 from datetime import datetime
 from app.menus.util import clear_screen, pause, mask_phone_number, normalize_msisdn
 from app.client.famplan import validate_msisdn
+from app.theme import _c, console, set_theme, get_active_theme_name, THEMES
 from app.menus.payment import show_transaction_history
 from app.menus.bookmark import show_bookmark_menu
 from app.menus.account import show_account_menu
 from app.menus.package import fetch_my_packages, get_packages_by_family, show_package_details
 from app.menus.hot import show_hot_menu, show_hot_menu2
-from app.theme import _c, console, set_theme, get_active_theme_name, THEMES
 from app.menus.purchase import purchase_by_family
 from app.menus.famplan import show_family_info
 from app.menus.circle import show_circle_info
@@ -82,7 +82,7 @@ def show_main_menu(profile, is_cached):
     print(" R. Registrasi Kartu")
     print(" P. Validasi PUK")
     print(" V. Validate msisdn")
-    print("menu.add_row("[bold]69[/]", f"[{_c('text_sub')}]🎨 Ganti Gaya[/]")
+    print(" M. 🎨 Ganti Gaya")
     print(" N. Notifikasi")
     print(" F. Refresh Data (Pulsa & Kuota)")
  #   print(" S. Sentry Mode")
