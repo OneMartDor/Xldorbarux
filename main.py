@@ -66,7 +66,8 @@ def show_main_menu(profile, is_cached):
     print("00. Bookmark Paket")
     print("99. Tutup aplikasi")
     print("-------------------------------------------------------")
-    # ========== Menu Ganti Tema ==========
+    
+# ========== Menu Ganti Tema ==========
 def menu_ganti_theme():
     clear_screen()
     theme_names = list(THEMES.keys())
@@ -106,8 +107,6 @@ def menu_ganti_theme():
     pause()
 
 # ========== Main Loop ==========
-
-
 def main():
     while True:
         active_user = AuthInstance.get_active_user()
