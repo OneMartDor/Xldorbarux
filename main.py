@@ -50,6 +50,7 @@ def show_main_menu(profile, is_cached):
     print(" 6. Beli Paket Semua")
     print(" 7. Beli Semua Paket")
     print(" 8. Riwayat Transaksi") print(" 9. Family Plan/Akrab Organizer") print("10. Circle") print("11. Store Segments") print("12. Store Family List") print("13. Store Packages") print("14. Redemables") print(" R. Registrasi Kartu") print(" P. Validasi PUK") print(" V. Validate msisdn") print(" N. Notifikasi") print(" F. Refresh Data (Pulsa & Kuota)") #   print(" S. Sentry Mode") print("00. Bookmark Paket") print("99. Tutup aplikasi")
+    print("-------------------------------------------------------")
 
 
 def main():
