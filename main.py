@@ -36,6 +36,16 @@ def pesan_info(msg):
     console.print(f"[{_c('text_warn')}]{msg}[/{_c('text_warn')}]")
 
 # ========== Panel & Banner ==========
+def _print_centered_panel(renderable, title="", border_style=""):
+    panel = Panel(
+        renderable,
+        title=title,
+        border_style=border_style,
+        padding=(0, 0),
+        expand=True,
+        title_align="center"
+    )
+    console.print(panel)
 
 WIDTH = 55
 
