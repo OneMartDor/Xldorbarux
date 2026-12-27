@@ -10,6 +10,16 @@ from app.client.purchase.qris import show_qris_payment
 from app.client.purchase.balance import settlement_balance
 from app.type_dict import PaymentItem
 
+def tampilkan_header():
+    header_text = Align.center(f"[{_c('text_title')}]✨Daftar Paket TerHOT🔥✨[/]")
+    panel = Panel(
+        header_text,
+        border_style=_c("border_primary"),
+        padding=(1, 4),
+        expand=True
+    )
+    console.print(panel)
+
 WIDTH = 55
 
 def show_hot_menu():
