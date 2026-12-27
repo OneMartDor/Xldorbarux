@@ -7,7 +7,6 @@ import sys, json
 from datetime import datetime
 from app.menus.util import clear_screen, pause, mask_phone_number, normalize_msisdn
 from app.client.famplan import validate_msisdn
-from app.theme import _c, console, set_theme, get_active_theme_name, THEMES
 from app.menus.payment import show_transaction_history
 from app.menus.bookmark import show_bookmark_menu
 from app.menus.account import show_account_menu
@@ -23,6 +22,7 @@ from app.menus.store.redemables import show_redeemables_menu
 from app.client.registration import dukcapil, validate_puk
 from app.service.auth import AuthInstance
 from app.service.sentry import enter_sentry_mode
+from app.theme import _c, console, set_theme, get_active_theme_name, THEMES
 from app.service.profile import get_profile_data, invalidate_profile_cache
 
 # ========== Utility Pesan ==========
