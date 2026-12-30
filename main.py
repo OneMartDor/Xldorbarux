@@ -237,8 +237,6 @@ def main():
             elif choice == "M":
                 menu_ganti_theme()
             elif choice == "99":
-                pesan_info("Keluar dari aplikasi.")
-                sys.exit(0)
             elif choice.lower() == "r":
                 clear_screen()
                 print("=" * WIDTH)
