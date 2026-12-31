@@ -69,7 +69,7 @@ def show_main_menu(profile, is_cached):
     print(f"Pulsa: Rp {profile['balance']} | Kuota: {profile.get('total_quota', '0 B')}".center(WIDTH))
     print(f"Aktif sampai: {expired_at_dt}".center(WIDTH)) # {cache_status}
     print(f"{profile['point_info']}".center(WIDTH))
-    print("=" * WIDTH)
+    print("=" * MINIMAL_DOUBLE_HEAD)
     print("Menu:")
     print(" 1. Login/Ganti akun")
     print(" 2. Lihat Paket Saya")
