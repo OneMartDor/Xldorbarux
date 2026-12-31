@@ -57,7 +57,7 @@ def show_main_menu(profile, is_cached):
     print(" 2. Lihat Paket Saya")
     print(" 3. Beli Paket 🔥 HOT 🔥")
     print(" 4. Beli Paket 🔥 HOT-2 🔥")
-    print(" 5. Beli Paket Berdasarkan Option Code")
+    print(" M. 🎨 Ganti Gaya")
     print(" 6. Beli Paket Berdasarkan Family Code")
     print(" 7. Beli Semua Paket di Family Code (loop)")
     print(" 8. Riwayat Transaksi")
@@ -160,9 +160,9 @@ def main():
                 show_hot_menu2()
                 invalidate_profile_cache()
                 continue
-            elif choice == "5":
-                oc = input("Enter option code (or '99' to cancel): ").strip()
-                if oc == "99":
+            elif choice == "M":
+                menu_ganti_theme()
+            elif choice == "99":
                     continue
                 show_package_details(AuthInstance.api_key, active_user["tokens"], oc, False)
                 invalidate_profile_cache()
