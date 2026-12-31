@@ -57,7 +57,7 @@ WIDTH = 55
 
 def show_main_menu(profile, is_cached):
     clear_screen()
-    print("=" * WIDTH)
+    print("=" * MINIMAL_DOUBLE_HEAD)
     ts = profile.get("balance_expired_at") or 0
     expired_at_dt = datetime.fromtimestamp(ts).strftime("%d %b %Y") if ts else "N/A"
     
@@ -65,11 +65,11 @@ def show_main_menu(profile, is_cached):
     
     masked_number = mask_phone_number(profile['number'])
     
-    print(f"Nomor: {masked_number} | Type: {profile['subscription_type']}".center(WIDTH))
-    print(f"Pulsa: Rp {profile['balance']} | Kuota: {profile.get('total_quota', '0 B')}".center(WIDTH))
-    print(f"Aktif sampai: {expired_at_dt}".center(WIDTH)) # {cache_status}
-    print(f"{profile['point_info']}".center(WIDTH))
-    print("=" * WIDTH)
+    print(f"Nomor: {masked_number} | Type: {profile['subscription_type']}".center(MINIMAL_DOUBLE_HEAD))
+    print(f"Pulsa: Rp {profile['balance']} | Kuota: {profile.get('total_quota', '0 B')}".center(MINIMAL_DOUBLE_HEAD))
+    print(f"Aktif sampai: {expired_at_dt}".center(MINIMAL_DOUBLE_HEAD)) # {cache_status}
+    print(f"{profile['point_info']}".center(MINIMAL_DOUBLE_HEAD))
+    print("=" * MINIMAL_DOUBLE_HEAD)
     print("Menu:")
     print(" 1. Login/Ganti akun")
     print(" 2. Lihat Paket Saya")
