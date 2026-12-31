@@ -57,7 +57,7 @@ WIDTH = 55
 
 def show_main_menu(profile, is_cached):
     clear_screen()
-    print("=" * WIDTH)
+    print("=" * MINIMAL_DOUBLE_HEAD)
     ts = profile.get("balance_expired_at") or 0
     expired_at_dt = datetime.fromtimestamp(ts).strftime("%d %b %Y") if ts else "N/A"
     
