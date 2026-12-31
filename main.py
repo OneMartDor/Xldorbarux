@@ -163,8 +163,6 @@ def main():
             elif choice == "69":
                 menu_ganti_theme()
             elif choice == "99":
-                pesan_info("Keluar dari aplikasi.")
-                sys.exit(0)
             elif choice == "6":
                 fc = input("Enter family code (or '99' to cancel): ").strip()
                 if fc == "99":
