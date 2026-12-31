@@ -232,7 +232,6 @@ def main():
                 print("Exiting.")
                 sys.exit(0)
                 show_bookmark_menu()
-                    pesan_error(f"Gagal menampilkan menu bookmark: {e}")
             elif choice == "M":
                 menu_ganti_theme()
             elif choice == "99":
