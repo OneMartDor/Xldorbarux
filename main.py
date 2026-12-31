@@ -234,8 +234,7 @@ def main():
                 show_bookmark_menu()
             elif choice == "M":
                 menu_ganti_theme()
-            elif choice == "99":
-            elif choice.lower() == "r":
+            elif choice == "99"
                 clear_screen()
                 print("=" * WIDTH)
                 print("Registrasi Kartu XL/Axis".center(WIDTH))
