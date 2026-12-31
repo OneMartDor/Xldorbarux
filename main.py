@@ -163,6 +163,10 @@ def main():
             elif choice == "69":
                 menu_ganti_theme()
             elif choice == "99":
+                continue
+                show_package_details(AuthInstance.api_key, active_user["tokens"], oc, False)
+                invalidate_profile_cache()
+                continue
             elif choice == "6":
                 fc = input("Enter family code (or '99' to cancel): ").strip()
                 if fc == "99":
