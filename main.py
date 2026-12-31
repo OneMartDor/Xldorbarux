@@ -160,9 +160,11 @@ def main():
                 show_hot_menu2()
                 invalidate_profile_cache()
                 continue
-            elif choice == "M":
+            elif choice == "69":
                 menu_ganti_theme()
             elif choice == "99":
+                pesan_info("Keluar dari aplikasi.")
+                sys.exit(0)
                     continue
                 show_package_details(AuthInstance.api_key, active_user["tokens"], oc, False)
                 invalidate_profile_cache()
