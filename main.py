@@ -160,7 +160,7 @@ def main():
                 show_hot_menu2()
                 invalidate_profile_cache()
                 continue
-            elif choice == "69":
+            elif choice == "M":
                 menu_ganti_theme()
             elif choice == "99":
                 continue
